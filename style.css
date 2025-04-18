@@ -1,0 +1,32 @@
+.bangla-font {
+  font-family: "Hind Siliguri", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poppins-medium {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+
+  }
+  
+
+#category_container button.active {
+  background-color: #2ad549; 
+  color: white; 
+
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+
+
+  
+
+  
+
+
+
